@@ -235,9 +235,9 @@
    "published": "2026-11-11"
   }
  ],
- "members": 151,
- "online": 11,
- "updated": "2026-12-01T06:13Z",
+ "members": 152,
+ "online": 26,
+ "updated": "2026-12-02T03:05Z",
  "live": {},
  "skins": {
   "@acehardware67": {
@@ -267,6 +267,30 @@
  },
  "news": [
   {
+   "title": "Marketplace Content December 2026",
+   "url": "https://www.minecraft.net/en-us/article/marketplace-content-december-2026",
+   "published": "2026-12-01",
+   "desc": "Explore December 2026’s Minecraft Marketplace Pass and Realms Plus lineup, featuring Villager News, MUTANTS!, Craftee Companion, and dragon-",
+   "image": "img/news/6170601372578a97.jpg",
+   "tag": "marketplace"
+  },
+  {
+   "title": "Minecraft 26.4 Pre-Release 3",
+   "url": "https://www.minecraft.net/en-us/article/minecraft-26-4-pre-release-3",
+   "published": "2026-12-01",
+   "desc": "Minecraft 26.4 Pre-Release 3",
+   "image": "img/news/57ef158928731761.jpg",
+   "tag": "update"
+  },
+  {
+   "title": "The Humblers Awaken out today",
+   "url": "https://www.minecraft.net/en-us/article/the-humblers-awaken-out-today",
+   "published": "2026-12-01",
+   "desc": "Gather your trusty allies, heroes! It’s time to venture deep into the unexplored reaches of the Sift, fight all-new mobs, explore fresh new ",
+   "image": "img/news/e52aba52d1ddda96.jpg",
+   "tag": "news"
+  },
+  {
    "title": "New on Java Realms: Frankenstein#39;s Map",
    "url": "https://www.minecraft.net/en-us/article/new-on-java-realms--frankenstein-s-map",
    "published": "2026-11-27",
@@ -289,30 +313,6 @@
    "desc": "Head’s up, Minecrafters! The Minecraft Block Friday 2026 sale is blazing into Minecraft Marketplace from November 24 at 10 am PT to December",
    "image": "img/news/d351f0948839a51a.jpg",
    "tag": "news"
-  },
-  {
-   "title": "Minecraft 26.4 Pre-Release 1",
-   "url": "https://www.minecraft.net/en-us/article/minecraft-26-4-pre-release-1",
-   "published": "2026-11-24",
-   "desc": "Minecraft 26.4 Pre-Release 1",
-   "image": "img/news/4e24f9d90b38f6c2.jpg",
-   "tag": "update"
-  },
-  {
-   "title": "Minecraft 26.4 Snapshot 10",
-   "url": "https://www.minecraft.net/en-us/article/minecraft-26-4-snapshot-9",
-   "published": "2026-11-17",
-   "desc": "Minecraft 26.4 Snapshot 10",
-   "image": "img/news/a0e3b3f93397b65d.jpg",
-   "tag": "update"
-  },
-  {
-   "title": "Minecraft Preview 26.70.26 Changelog",
-   "url": "https://www.minecraft.net/en-us/article/minecraft-preview-26-70-26",
-   "published": "2026-11-17",
-   "desc": "Minecraft Preview 26.70.26 Changelog",
-   "image": "img/news/71053c3d9fd2288c.jpg",
-   "tag": "update"
   }
  ],
  "last_seen": {
