@@ -235,9 +235,9 @@
    "published": "2026-11-11"
   }
  ],
- "members": 152,
- "online": 26,
- "updated": "2026-12-02T03:05Z",
+ "members": 153,
+ "online": 32,
+ "updated": "2026-12-03T02:08Z",
  "live": {},
  "skins": {
   "@acehardware67": {
@@ -266,6 +266,14 @@
   }
  },
  "news": [
+  {
+   "title": "Mob Menagerie: Zoglin",
+   "url": "https://www.minecraft.net/en-us/article/zoglin",
+   "published": "2026-12-02",
+   "desc": "Hoglins are pretty unpleasant beasts. But what happens if you take them out of the Nether and bring them to the Overworld? Learn more about ",
+   "image": "img/news/a74f08923eed126d.jpg",
+   "tag": "news"
+  },
   {
    "title": "Marketplace Content December 2026",
    "url": "https://www.minecraft.net/en-us/article/marketplace-content-december-2026",
@@ -305,19 +313,11 @@
    "desc": "Minecraft 26.4 Pre-Release 2",
    "image": "img/news/0a928bc6eabaa2f7.jpg",
    "tag": "update"
-  },
-  {
-   "title": "Is it Block Friday yet?",
-   "url": "https://www.minecraft.net/en-us/article/block-friday-2026",
-   "published": "2026-11-24",
-   "desc": "Head’s up, Minecrafters! The Minecraft Block Friday 2026 sale is blazing into Minecraft Marketplace from November 24 at 10 am PT to December",
-   "image": "img/news/d351f0948839a51a.jpg",
-   "tag": "news"
   }
  ],
  "last_seen": {
   "@acehardware67": "2026-11-28T02:49Z",
-  "@prep4cringe": "2026-11-29T16:51Z",
+  "@prep4cringe": "2026-12-03T02:08Z",
   "@fireblade-yt": "2026-11-10T20:25Z",
   "@h2ozero": "2026-11-22T19:22Z",
   "@undercard594": "2026-11-22T19:22Z",
