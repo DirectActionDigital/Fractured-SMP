@@ -236,8 +236,8 @@
   }
  ],
  "members": 152,
- "online": 22,
- "updated": "2026-12-04T21:43Z",
+ "online": 35,
+ "updated": "2026-12-05T03:10Z",
  "live": {},
  "skins": {
   "@acehardware67": {
@@ -266,6 +266,14 @@
   }
  },
  "news": [
+  {
+   "title": "Play the Deep Freeze on December 8",
+   "url": "https://www.minecraft.net/en-us/article/deep-freeze-official-release-date",
+   "published": "2026-12-04",
+   "desc": "tbd",
+   "image": "img/news/5fc32e6f4b53aa3b.png",
+   "tag": "news"
+  },
   {
    "title": "Block of the Month: Stairs",
    "url": "https://www.minecraft.net/en-us/article/minecraft-stairs",
@@ -305,14 +313,6 @@
    "desc": "Minecraft 26.4 Pre-Release 3",
    "image": "img/news/57ef158928731761.jpg",
    "tag": "update"
-  },
-  {
-   "title": "The Humblers Awaken out today",
-   "url": "https://www.minecraft.net/en-us/article/the-humblers-awaken-out-today",
-   "published": "2026-12-01",
-   "desc": "Gather your trusty allies, heroes! It’s time to venture deep into the unexplored reaches of the Sift, fight all-new mobs, explore fresh new ",
-   "image": "img/news/e52aba52d1ddda96.jpg",
-   "tag": "news"
   }
  ],
  "last_seen": {
