@@ -236,8 +236,8 @@
   }
  ],
  "members": 160,
- "online": 29,
- "updated": "2026-12-08T20:15Z",
+ "online": 21,
+ "updated": "2026-12-09T04:54Z",
  "live": {},
  "skins": {
   "@acehardware67": {
@@ -267,6 +267,30 @@
  },
  "news": [
   {
+   "title": "Play the Deep Freeze today",
+   "url": "https://www.minecraft.net/en-us/article/play-deep-freeze",
+   "published": "2026-12-08",
+   "desc": "The Deep Freeze is now available in Minecraft: Bedrock Edition and Java Edition as a free game drop. Battle frostbite mobs with ice balls, b",
+   "image": "img/news/23f313664fc1cbfe.jpg",
+   "tag": "news"
+  },
+  {
+   "title": "Minecraft: Bedrock Edition 26.70 Changelog",
+   "url": "https://www.minecraft.net/en-us/article/minecraft--bedrock-edition-26-70-changelog",
+   "published": "2026-12-08",
+   "desc": "The Deep Freeze is out now in Minecraft!",
+   "image": "img/news/c0b5b98c38597739.jpg",
+   "tag": "update"
+  },
+  {
+   "title": "Minecraft: Java Edition 26.4",
+   "url": "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4",
+   "published": "2026-12-08",
+   "desc": "Minecraft 26.4",
+   "image": "img/news/9b9de7813dfc6b05.jpg",
+   "tag": "update"
+  },
+  {
    "title": "Minecraft 26.4 Release Candidate 2",
    "url": "https://www.minecraft.net/en-us/article/minecraft-26-4-release-candidate-2",
    "published": "2026-12-07",
@@ -278,7 +302,7 @@
    "title": "Play the Deep Freeze on December 8",
    "url": "https://www.minecraft.net/en-us/article/deep-freeze-official-release-date",
    "published": "2026-12-04",
-   "desc": "tbd",
+   "desc": "Is your throwing arm warm enough for all the ice balls that need tossing, and are your legs even warmer for the frostbites you need to flee?",
    "image": "img/news/5fc32e6f4b53aa3b.png",
    "tag": "news"
   },
@@ -289,30 +313,6 @@
    "desc": "There are 58 different stair variants in Minecraft, and they are made in more or less the same way. Six blocks of a given type, arranged in ",
    "image": "img/news/357609c9016cf63c.jpg",
    "tag": "news"
-  },
-  {
-   "title": "Minecraft 26.4 Release Candidate 1",
-   "url": "https://www.minecraft.net/en-us/article/minecraft-26-4-release-candidate-1",
-   "published": "2026-12-03",
-   "desc": "Minecraft 26.4 Release Candidate 1",
-   "image": "img/news/21508f9fc3b8e54d.jpg",
-   "tag": "update"
-  },
-  {
-   "title": "Mob Menagerie: Zoglin",
-   "url": "https://www.minecraft.net/en-us/article/zoglin",
-   "published": "2026-12-02",
-   "desc": "Hoglins are pretty unpleasant beasts. But what happens if you take them out of the Nether and bring them to the Overworld? Learn more about ",
-   "image": "img/news/a74f08923eed126d.jpg",
-   "tag": "news"
-  },
-  {
-   "title": "Marketplace Content December 2026",
-   "url": "https://www.minecraft.net/en-us/article/marketplace-content-december-2026",
-   "published": "2026-12-01",
-   "desc": "Explore December 2026’s Minecraft Marketplace Pass and Realms Plus lineup, featuring Villager News, MUTANTS!, Craftee Companion, and dragon-",
-   "image": "img/news/6170601372578a97.jpg",
-   "tag": "marketplace"
   }
  ],
  "last_seen": {
