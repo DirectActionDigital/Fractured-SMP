@@ -236,8 +236,8 @@
   }
  ],
  "members": 158,
- "online": 28,
- "updated": "2026-12-09T18:46Z",
+ "online": 13,
+ "updated": "2026-12-10T07:57Z",
  "live": {},
  "skins": {
   "@acehardware67": {
@@ -267,6 +267,14 @@
  },
  "news": [
   {
+   "title": "Mine it in mouse mode!",
+   "url": "https://www.minecraft.net/en-us/article/mouse-mode-minecraft-nintendo-switch-2",
+   "published": "2026-12-09",
+   "desc": "Mine it in mouse mode! Mouse mode has arrived for Minecraft on Nintendo Switch™ 2, combining console convenience with the joy of mouse contr",
+   "image": "img/news/ffd791713def581f.jpg",
+   "tag": "news"
+  },
+  {
    "title": "Play the Deep Freeze today",
    "url": "https://www.minecraft.net/en-us/article/play-deep-freeze",
    "published": "2026-12-08",
@@ -291,28 +299,20 @@
    "tag": "update"
   },
   {
+   "title": "A decade of Minecraft Education",
+   "url": "https://www.minecraft.net/en-us/article/a-decade-of-minecraft-education",
+   "published": "2026-12-07",
+   "desc": "",
+   "image": "img/news/d3478dba2e4aefdf.jpg",
+   "tag": "news"
+  },
+  {
    "title": "Minecraft 26.4 Release Candidate 2",
    "url": "https://www.minecraft.net/en-us/article/minecraft-26-4-release-candidate-2",
    "published": "2026-12-07",
    "desc": "Minecraft 26.4 Release Candidate 2",
    "image": "img/news/24c4379d18b4016a.jpg",
    "tag": "update"
-  },
-  {
-   "title": "Play the Deep Freeze on December 8",
-   "url": "https://www.minecraft.net/en-us/article/deep-freeze-official-release-date",
-   "published": "2026-12-04",
-   "desc": "Is your throwing arm warm enough for all the ice balls that need tossing, and are your legs even warmer for the frostbites you need to flee?",
-   "image": "img/news/5fc32e6f4b53aa3b.png",
-   "tag": "news"
-  },
-  {
-   "title": "Block of the Month: Stairs",
-   "url": "https://www.minecraft.net/en-us/article/minecraft-stairs",
-   "published": "2026-12-03",
-   "desc": "There are 58 different stair variants in Minecraft, and they are made in more or less the same way. Six blocks of a given type, arranged in ",
-   "image": "img/news/357609c9016cf63c.jpg",
-   "tag": "news"
   }
  ],
  "last_seen": {
