@@ -53,6 +53,11 @@
   ],
   "@vexan22": [
    {
+    "id": "XsRXmLmDXDg",
+    "title": "You cant run from me",
+    "published": "2026-12-11"
+   },
+   {
     "id": "wWJU-wK2eck",
     "title": "This guy thought he could beat me...",
     "published": "2026-12-08"
@@ -61,11 +66,6 @@
     "id": "O4GnKZDGVh8",
     "title": "I Joined Minecrafts Greatest Empire",
     "published": "2026-11-25"
-   },
-   {
-    "id": "ZVb_gVO2Tgo",
-    "title": "I changed my keybinds",
-    "published": "2026-11-08"
    }
   ],
   "@fireblade-yt": [
@@ -236,8 +236,8 @@
   }
  ],
  "members": 158,
- "online": 13,
- "updated": "2026-12-10T07:57Z",
+ "online": 32,
+ "updated": "2026-12-11T01:26Z",
  "live": {},
  "skins": {
   "@acehardware67": {
@@ -266,6 +266,22 @@
   }
  },
  "news": [
+  {
+   "title": "Go green with DreamWorks Animation’s Shrek DLC",
+   "url": "https://www.minecraft.net/en-us/article/dreamworks-animations-shrek-dlc",
+   "published": "2026-12-10",
+   "desc": "Go green with DreamWorks Animation’s Shrek DLC for Minecraft! Celebrate everyone’s favorite layered ogre with the Shrek Skin Pack, featuring",
+   "image": "img/news/c9c1ff04d1ba431c.jpg",
+   "tag": "news"
+  },
+  {
+   "title": "Minecraft 26.4.1 Release Candidate 1",
+   "url": "https://www.minecraft.net/en-us/article/minecraft-26-4-1-release-candidate-1",
+   "published": "2026-12-10",
+   "desc": "Minecraft 26.4.1 Release Candidate 1",
+   "image": "img/news/6bc6ffad83a1aa57.jpg",
+   "tag": "update"
+  },
   {
    "title": "Mine it in mouse mode!",
    "url": "https://www.minecraft.net/en-us/article/mouse-mode-minecraft-nintendo-switch-2",
@@ -296,22 +312,6 @@
    "published": "2026-12-08",
    "desc": "Minecraft 26.4",
    "image": "img/news/9b9de7813dfc6b05.jpg",
-   "tag": "update"
-  },
-  {
-   "title": "A decade of Minecraft Education",
-   "url": "https://www.minecraft.net/en-us/article/a-decade-of-minecraft-education",
-   "published": "2026-12-07",
-   "desc": "",
-   "image": "img/news/d3478dba2e4aefdf.jpg",
-   "tag": "news"
-  },
-  {
-   "title": "Minecraft 26.4 Release Candidate 2",
-   "url": "https://www.minecraft.net/en-us/article/minecraft-26-4-release-candidate-2",
-   "published": "2026-12-07",
-   "desc": "Minecraft 26.4 Release Candidate 2",
-   "image": "img/news/24c4379d18b4016a.jpg",
    "tag": "update"
   }
  ],
