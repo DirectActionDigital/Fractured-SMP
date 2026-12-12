@@ -235,9 +235,9 @@
    "published": "2026-11-11"
   }
  ],
- "members": 157,
- "online": 20,
- "updated": "2026-12-11T17:04Z",
+ "members": 156,
+ "online": 21,
+ "updated": "2026-12-12T08:44Z",
  "live": {},
  "skins": {
   "@acehardware67": {
@@ -250,7 +250,7 @@
   },
   "@undercard594": {
    "name": "UNDERcard594",
-   "model": "slim"
+   "model": "default"
   },
   "@vexan22": {
    "name": "_Vexan_",
@@ -266,6 +266,14 @@
   }
  },
  "news": [
+  {
+   "title": "Play the Deep Freeze in Realms",
+   "url": "https://www.minecraft.net/en-us/article/deep-freeze-realms",
+   "published": "2026-12-11",
+   "desc": "",
+   "image": "img/news/4c6b29f3f05de411.jpg",
+   "tag": "realms"
+  },
   {
    "title": "Go green with DreamWorks Animation’s Shrek DLC",
    "url": "https://www.minecraft.net/en-us/article/dreamworks-animations-shrek-dlc",
@@ -304,14 +312,6 @@
    "published": "2026-12-08",
    "desc": "The Deep Freeze is out now in Minecraft!",
    "image": "img/news/c0b5b98c38597739.jpg",
-   "tag": "update"
-  },
-  {
-   "title": "Minecraft: Java Edition 26.4",
-   "url": "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4",
-   "published": "2026-12-08",
-   "desc": "Minecraft 26.4",
-   "image": "img/news/9b9de7813dfc6b05.jpg",
    "tag": "update"
   }
  ],
