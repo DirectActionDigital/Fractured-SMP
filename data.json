@@ -173,71 +173,11 @@
    "id": "0k-LbsDjf9E",
    "title": "Searching For My Lost Teammate",
    "published": "2026-07-07"
-  },
-  {
-   "id": "MyQ7ZG3nQy4",
-   "title": "How I Escaped PRISON on the Fractured SMP",
-   "published": "2026-07-08"
-  },
-  {
-   "id": "qHUR7-aPMUE",
-   "title": "I Got Hunted by a Minecraft Mace MASTER",
-   "published": "2026-07-20"
-  },
-  {
-   "id": "xDd8RqvPcuk",
-   "title": "I Got Hunted By the Minecraft POLICE FORCE",
-   "published": "2026-08-22"
-  },
-  {
-   "id": "8h8FIx7L6LE",
-   "title": "I Exposed Minecrafts Biggest FRAUD",
-   "published": "2026-09-26"
-  },
-  {
-   "id": "ldIBY0gCtIE",
-   "title": "Fractured SMP: The Great Rivalry WAR",
-   "published": "2026-10-18"
-  },
-  {
-   "id": "rsppSR5VCo4",
-   "title": "I Joined Minecraft’s DEADLIEST 3 Life Server",
-   "published": "2026-09-12"
-  },
-  {
-   "id": "PY9JhuazHE8",
-   "title": "I Joined the Smallest Civilization on the Fractured SMP",
-   "published": "2026-10-09"
-  },
-  {
-   "id": "scshrFByMb4",
-   "title": "My First Journey on the Fractured SMP",
-   "published": "2026-10-05"
-  },
-  {
-   "id": "mXaKaF3k6EU",
-   "title": "I Discovered Minecrafts Greatest Empire",
-   "published": "2026-11-26"
-  },
-  {
-   "id": "O4GnKZDGVh8",
-   "title": "I Joined Minecrafts Greatest Empire",
-   "published": null
-  },
-  {
-   "id": "3mwUfyHyX2o",
-   "title": "I Discovered the Black Market on Fractured SMP",
-   "published": "2026-11-06"
-  },
-  {
-   "id": "27i9fTU9YhI",
-   "title": "I Got Hunted by Minecrafts DEADLIEST Bandits",
-   "published": "2026-11-11"
   }
  ],
  "members": 159,
- "online": 22,
- "updated": "2026-12-14T22:15Z",
+ "online": 19,
+ "updated": "2026-12-15T16:05Z",
  "live": {},
  "skins": {
   "@acehardware67": {
@@ -266,6 +206,22 @@
   }
  },
  "news": [
+  {
+   "title": "LET’S PLAY: SEASONS REALISM+",
+   "url": "https://www.minecraft.net/en-us/article/let-s-play-seasons-realism-plus",
+   "published": "2026-12-14",
+   "desc": "Give your Minecraft world a seasonal makeover with Seasons Realism+ by 5 Frame Studios, this month’s Minecraft Marketplace showcase! This te",
+   "image": "img/news/c746adaed7bb43aa.png",
+   "tag": "news"
+  },
+  {
+   "title": "Minecraft 26.4.1 Release Candidate 2",
+   "url": "https://www.minecraft.net/en-us/article/minecraft-26-4-1-release-candidate-2",
+   "published": "2026-12-14",
+   "desc": "Minecraft 26.4.1 Release Candidate 2",
+   "image": "img/news/30b8862dc87e1405.jpg",
+   "tag": "update"
+  },
   {
    "title": "Play the Deep Freeze in Realms",
    "url": "https://www.minecraft.net/en-us/article/deep-freeze-realms",
@@ -297,22 +253,6 @@
    "desc": "Mine it in mouse mode! Mouse mode has arrived for Minecraft on Nintendo Switch™ 2, combining console convenience with the joy of mouse contr",
    "image": "img/news/ffd791713def581f.jpg",
    "tag": "news"
-  },
-  {
-   "title": "Play the Deep Freeze today",
-   "url": "https://www.minecraft.net/en-us/article/play-deep-freeze",
-   "published": "2026-12-08",
-   "desc": "The Deep Freeze is now available in Minecraft: Bedrock Edition and Java Edition as a free game drop. Battle frostbite mobs with ice balls, b",
-   "image": "img/news/23f313664fc1cbfe.jpg",
-   "tag": "news"
-  },
-  {
-   "title": "Minecraft: Bedrock Edition 26.70 Changelog",
-   "url": "https://www.minecraft.net/en-us/article/minecraft--bedrock-edition-26-70-changelog",
-   "published": "2026-12-08",
-   "desc": "The Deep Freeze is out now in Minecraft!",
-   "image": "img/news/c0b5b98c38597739.jpg",
-   "tag": "update"
   }
  ],
  "last_seen": {
