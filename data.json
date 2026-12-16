@@ -176,8 +176,8 @@
   }
  ],
  "members": 159,
- "online": 19,
- "updated": "2026-12-15T16:05Z",
+ "online": 13,
+ "updated": "2026-12-16T07:41Z",
  "live": {},
  "skins": {
   "@acehardware67": {
@@ -206,6 +206,14 @@
   }
  },
  "news": [
+  {
+   "title": "Minecraft 26.4.1 Release Candidate 3",
+   "url": "https://www.minecraft.net/en-us/article/minecraft-26-4-1-release-candidate-3",
+   "published": "2026-12-15",
+   "desc": "Minecraft 26.4.1 Release Candidate 3",
+   "image": "img/news/826a94be3559f1a4.jpg",
+   "tag": "update"
+  },
   {
    "title": "LET’S PLAY: SEASONS REALISM+",
    "url": "https://www.minecraft.net/en-us/article/let-s-play-seasons-realism-plus",
@@ -245,14 +253,6 @@
    "desc": "Minecraft 26.4.1 Release Candidate 1",
    "image": "img/news/6bc6ffad83a1aa57.jpg",
    "tag": "update"
-  },
-  {
-   "title": "Mine it in mouse mode!",
-   "url": "https://www.minecraft.net/en-us/article/mouse-mode-minecraft-nintendo-switch-2",
-   "published": "2026-12-09",
-   "desc": "Mine it in mouse mode! Mouse mode has arrived for Minecraft on Nintendo Switch™ 2, combining console convenience with the joy of mouse contr",
-   "image": "img/news/ffd791713def581f.jpg",
-   "tag": "news"
   }
  ],
  "last_seen": {
