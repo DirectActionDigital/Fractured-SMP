@@ -70,6 +70,11 @@
   ],
   "@fireblade-yt": [
    {
+    "id": "fKQWyUU4Hl0",
+    "title": "almost 500 subs",
+    "published": "2026-12-16"
+   },
+   {
     "id": "xjAHcFFxtds",
     "title": "He always knows...",
     "published": "2026-12-06"
@@ -78,11 +83,6 @@
     "id": "vdBK7Egt2z0",
     "title": "what does this mean?",
     "published": "2026-11-08"
-   },
-   {
-    "id": "3mwUfyHyX2o",
-    "title": "I Discovered the Black Market on Fractured SMP",
-    "published": "2026-11-06"
    }
   ],
   "@h2ozero": [
@@ -235,9 +235,9 @@
    "published": null
   }
  ],
- "members": 159,
- "online": 21,
- "updated": "2026-12-16T18:27Z",
+ "members": 158,
+ "online": 28,
+ "updated": "2026-12-17T00:34Z",
  "live": {},
  "skins": {
   "@acehardware67": {
@@ -266,6 +266,22 @@
   }
  },
  "news": [
+  {
+   "title": "Ice Hotel Community Challenge",
+   "url": "https://www.minecraft.net/en-us/article/ice-hotel-community-challenge",
+   "published": "2026-12-16",
+   "desc": "",
+   "image": "img/news/f6a2223f4d22fd12.jpg",
+   "tag": "news"
+  },
+  {
+   "title": "Minecraft 26.4.1 Release Candidate 4",
+   "url": "https://www.minecraft.net/en-us/article/minecraft-26-4-1-release-candidate-4",
+   "published": "2026-12-16",
+   "desc": "Minecraft 26.4.1 Release Candidate 4",
+   "image": "img/news/cef1ac79eed389e3.jpg",
+   "tag": "update"
+  },
   {
    "title": "Minecraft 26.4.1 Release Candidate 3",
    "url": "https://www.minecraft.net/en-us/article/minecraft-26-4-1-release-candidate-3",
@@ -297,22 +313,6 @@
    "desc": "",
    "image": "img/news/4c6b29f3f05de411.jpg",
    "tag": "realms"
-  },
-  {
-   "title": "Go green with DreamWorks Animation’s Shrek DLC",
-   "url": "https://www.minecraft.net/en-us/article/dreamworks-animations-shrek-dlc",
-   "published": "2026-12-10",
-   "desc": "Go green with DreamWorks Animation’s Shrek DLC for Minecraft! Celebrate everyone’s favorite layered ogre with the Shrek Skin Pack, featuring",
-   "image": "img/news/c9c1ff04d1ba431c.jpg",
-   "tag": "news"
-  },
-  {
-   "title": "Minecraft 26.4.1 Release Candidate 1",
-   "url": "https://www.minecraft.net/en-us/article/minecraft-26-4-1-release-candidate-1",
-   "published": "2026-12-10",
-   "desc": "Minecraft 26.4.1 Release Candidate 1",
-   "image": "img/news/6bc6ffad83a1aa57.jpg",
-   "tag": "update"
   }
  ],
  "last_seen": {
