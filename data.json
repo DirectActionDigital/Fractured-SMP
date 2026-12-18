@@ -53,19 +53,19 @@
   ],
   "@vexan22": [
    {
+    "id": "0sz0yitDYA4",
+    "title": "The big test...",
+    "published": "2026-12-18"
+   },
+   {
+    "id": "f95Sa0kOZTQ",
+    "title": "#minecraft",
+    "published": "2026-12-17"
+   },
+   {
     "id": "jLGjvb7tM1s",
     "title": "Finally on the spear mace leaderboard",
     "published": "2026-12-16"
-   },
-   {
-    "id": "uzJIO4b26c0",
-    "title": "You think you can beat me",
-    "published": "2026-12-13"
-   },
-   {
-    "id": "XsRXmLmDXDg",
-    "title": "You cant run from me",
-    "published": "2026-12-11"
    }
   ],
   "@fireblade-yt": [
@@ -236,8 +236,8 @@
   }
  ],
  "members": 159,
- "online": 29,
- "updated": "2026-12-17T22:35Z",
+ "online": 26,
+ "updated": "2026-12-18T01:46Z",
  "live": {},
  "skins": {
   "@acehardware67": {
@@ -246,7 +246,7 @@
   },
   "@prep4cringe": {
    "name": "Prep4Cringe",
-   "model": "slim"
+   "model": "default"
   },
   "@undercard594": {
    "name": "UNDERcard594",
@@ -266,6 +266,30 @@
   }
  },
  "news": [
+  {
+   "title": "New Year Sale 2026",
+   "url": "https://www.minecraft.net/en-us/article/new-years-sale-2026",
+   "published": "2026-12-17",
+   "desc": "Treat yourself to the Minecraft Marketplace New Year Sale, running from December 17 at 10 AM PT through January 12 at 10 AM PT! Save 33% on ",
+   "image": "img/news/eff1e366d1fc0a68.jpg",
+   "tag": "news"
+  },
+  {
+   "title": "Build and run your own farm in Farm it!",
+   "url": "https://www.minecraft.net/en-us/article/farm-it",
+   "published": "2026-12-17",
+   "desc": "Grow your farming dreams in Farm it!, a multiplayer Minecraft farming experience from GoE-craft. Plant crops, raise animals, craft goods, an",
+   "image": "img/news/c6e9f49411b916d0.jpg",
+   "tag": "news"
+  },
+  {
+   "title": "Minecraft: Java Edition 26.4.1",
+   "url": "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4-1",
+   "published": "2026-12-17",
+   "desc": "Minecraft 26.4.1",
+   "image": "img/news/bd8d5939d6f97dbe.jpg",
+   "tag": "update"
+  },
   {
    "title": "Ice Hotel Community Challenge",
    "url": "https://www.minecraft.net/en-us/article/ice-hotel-community-challenge",
@@ -289,35 +313,11 @@
    "desc": "Minecraft 26.4.1 Release Candidate 3",
    "image": "img/news/826a94be3559f1a4.jpg",
    "tag": "update"
-  },
-  {
-   "title": "LET’S PLAY: SEASONS REALISM+",
-   "url": "https://www.minecraft.net/en-us/article/let-s-play-seasons-realism-plus",
-   "published": "2026-12-14",
-   "desc": "Give your Minecraft world a seasonal makeover with Seasons Realism+ by 5 Frame Studios, this month’s Minecraft Marketplace showcase! This te",
-   "image": "img/news/c746adaed7bb43aa.png",
-   "tag": "news"
-  },
-  {
-   "title": "Minecraft 26.4.1 Release Candidate 2",
-   "url": "https://www.minecraft.net/en-us/article/minecraft-26-4-1-release-candidate-2",
-   "published": "2026-12-14",
-   "desc": "Minecraft 26.4.1 Release Candidate 2",
-   "image": "img/news/30b8862dc87e1405.jpg",
-   "tag": "update"
-  },
-  {
-   "title": "Play the Deep Freeze in Realms",
-   "url": "https://www.minecraft.net/en-us/article/deep-freeze-realms",
-   "published": "2026-12-11",
-   "desc": "",
-   "image": "img/news/4c6b29f3f05de411.jpg",
-   "tag": "realms"
   }
  ],
  "last_seen": {
   "@acehardware67": "2026-11-28T02:49Z",
-  "@prep4cringe": "2026-12-17T22:35Z",
+  "@prep4cringe": "2026-12-18T01:46Z",
   "@fireblade-yt": "2026-12-05T20:25Z",
   "@h2ozero": "2026-11-22T19:22Z",
   "@undercard594": "2026-11-22T19:22Z",
