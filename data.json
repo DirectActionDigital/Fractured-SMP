@@ -53,11 +53,6 @@
   ],
   "@vexan22": [
    {
-    "id": "0sz0yitDYA4",
-    "title": "The big test...",
-    "published": "2026-12-18"
-   },
-   {
     "id": "jLGjvb7tM1s",
     "title": "Finally on the spear mace leaderboard",
     "published": "2026-12-16"
@@ -66,6 +61,11 @@
     "id": "uzJIO4b26c0",
     "title": "You think you can beat me",
     "published": "2026-12-13"
+   },
+   {
+    "id": "XsRXmLmDXDg",
+    "title": "You cant run from me",
+    "published": "2026-12-11"
    }
   ],
   "@fireblade-yt": [
@@ -236,8 +236,8 @@
   }
  ],
  "members": 159,
- "online": 31,
- "updated": "2026-12-18T22:44Z",
+ "online": 30,
+ "updated": "2026-12-19T01:44Z",
  "live": {},
  "skins": {
   "@acehardware67": {
@@ -246,7 +246,7 @@
   },
   "@prep4cringe": {
    "name": "Prep4Cringe",
-   "model": "default"
+   "model": "slim"
   },
   "@undercard594": {
    "name": "UNDERcard594",
@@ -266,6 +266,22 @@
   }
  },
  "news": [
+  {
+   "title": "Minecraft Dungeons now available on iOS",
+   "url": "https://www.minecraft.net/en-us/article/minecraft-dungeons-now-available-on-ios",
+   "published": "2026-12-18",
+   "desc": "Minecraft Dungeons is now available on iOS! Learn more about the game and how to get it in this article.",
+   "image": "img/news/2f27a12b8454ffed.jpg",
+   "tag": "news"
+  },
+  {
+   "title": "New on Java Realms: Java Realms Day Across the World",
+   "url": "https://www.minecraft.net/en-us/article/new-on-java-realms-festive-edition-2026",
+   "published": "2026-12-18",
+   "desc": "Celebrate Java Realms Day with seven festive Minecraft Java Realms maps and absolutely zero coal! Join Sabine and Oskar as they set aside th",
+   "image": "img/news/d125030ebd644b87.jpg",
+   "tag": "realms"
+  },
   {
    "title": "New Year Sale 2026",
    "url": "https://www.minecraft.net/en-us/article/new-years-sale-2026",
@@ -297,22 +313,6 @@
    "desc": "",
    "image": "img/news/f6a2223f4d22fd12.jpg",
    "tag": "news"
-  },
-  {
-   "title": "Minecraft 26.4.1 Release Candidate 4",
-   "url": "https://www.minecraft.net/en-us/article/minecraft-26-4-1-release-candidate-4",
-   "published": "2026-12-16",
-   "desc": "Minecraft 26.4.1 Release Candidate 4",
-   "image": "img/news/cef1ac79eed389e3.jpg",
-   "tag": "update"
-  },
-  {
-   "title": "Minecraft 26.4.1 Release Candidate 3",
-   "url": "https://www.minecraft.net/en-us/article/minecraft-26-4-1-release-candidate-3",
-   "published": "2026-12-15",
-   "desc": "Minecraft 26.4.1 Release Candidate 3",
-   "image": "img/news/826a94be3559f1a4.jpg",
-   "tag": "update"
   }
  ],
  "last_seen": {
