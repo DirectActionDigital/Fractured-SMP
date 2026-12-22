@@ -236,8 +236,8 @@
   }
  ],
  "members": 159,
- "online": 34,
- "updated": "2026-12-21T23:51Z",
+ "online": 21,
+ "updated": "2026-12-22T06:20Z",
  "live": {},
  "skins": {
   "@acehardware67": {
@@ -266,6 +266,14 @@
   }
  },
  "news": [
+  {
+   "title": "Join the Snowball Showdown",
+   "url": "https://www.minecraft.net/en-us/article/snowball-showdown",
+   "published": "2026-12-21",
+   "desc": "",
+   "image": "img/news/c4a4019b656114b9.jpg",
+   "tag": "news"
+  },
   {
    "title": "Minecraft Dungeons now available on iOS",
    "url": "https://www.minecraft.net/en-us/article/minecraft-dungeons-now-available-on-ios",
@@ -305,14 +313,6 @@
    "desc": "Minecraft 26.4.1",
    "image": "img/news/bd8d5939d6f97dbe.jpg",
    "tag": "update"
-  },
-  {
-   "title": "Ice Hotel Community Challenge",
-   "url": "https://www.minecraft.net/en-us/article/ice-hotel-community-challenge",
-   "published": "2026-12-16",
-   "desc": "",
-   "image": "img/news/f6a2223f4d22fd12.jpg",
-   "tag": "news"
   }
  ],
  "last_seen": {
