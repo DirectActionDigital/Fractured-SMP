@@ -53,11 +53,6 @@
   ],
   "@vexan22": [
    {
-    "id": "SjVucyrVfAg",
-    "title": "How I Got Banned On Arch MC...",
-    "published": "2026-12-23"
-   },
-   {
     "id": "jLGjvb7tM1s",
     "title": "Finally on the spear mace leaderboard",
     "published": "2026-12-16"
@@ -66,6 +61,11 @@
     "id": "uzJIO4b26c0",
     "title": "You think you can beat me",
     "published": "2026-12-13"
+   },
+   {
+    "id": "XsRXmLmDXDg",
+    "title": "You cant run from me",
+    "published": "2026-12-11"
    }
   ],
   "@fireblade-yt": [
@@ -233,11 +233,16 @@
    "id": "27i9fTU9YhI",
    "title": "I Got Hunted by Minecrafts DEADLIEST Bandits",
    "published": null
+  },
+  {
+   "id": "lBmUvZQdmmY",
+   "title": "I Got Hunted by an Invisible Assassin Team",
+   "published": null
   }
  ],
  "members": 158,
- "online": 20,
- "updated": "2026-12-24T06:37Z",
+ "online": 19,
+ "updated": "2026-12-24T14:24Z",
  "live": {},
  "skins": {
   "@acehardware67": {
