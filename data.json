@@ -236,8 +236,8 @@
   }
  ],
  "members": 158,
- "online": 43,
- "updated": "2026-12-23T20:07Z",
+ "online": 28,
+ "updated": "2026-12-24T00:21Z",
  "live": {},
  "skins": {
   "@acehardware67": {
@@ -275,6 +275,14 @@
    "tag": "news"
   },
   {
+   "title": "Únete al Snowball Showdown",
+   "url": "https://www.minecraft.net/en-us/article/snowball-showdown-es",
+   "published": "2026-12-21",
+   "desc": "",
+   "image": "img/news/c4a4019b656114b9.jpg",
+   "tag": "news"
+  },
+  {
    "title": "Minecraft Dungeons now available on iOS",
    "url": "https://www.minecraft.net/en-us/article/minecraft-dungeons-now-available-on-ios",
    "published": "2026-12-18",
@@ -305,19 +313,11 @@
    "desc": "Grow your farming dreams in Farm it!, a multiplayer Minecraft farming experience from GoE-craft. Plant crops, raise animals, craft goods, an",
    "image": "img/news/c6e9f49411b916d0.jpg",
    "tag": "news"
-  },
-  {
-   "title": "Minecraft: Java Edition 26.4.1",
-   "url": "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4-1",
-   "published": "2026-12-17",
-   "desc": "Minecraft 26.4.1",
-   "image": "img/news/bd8d5939d6f97dbe.jpg",
-   "tag": "update"
   }
  ],
  "last_seen": {
   "@acehardware67": "2026-11-28T02:49Z",
-  "@prep4cringe": "2026-12-23T20:07Z",
+  "@prep4cringe": "2026-12-24T00:20Z",
   "@fireblade-yt": "2026-12-05T20:25Z",
   "@h2ozero": "2026-11-22T19:22Z",
   "@undercard594": "2026-12-21T23:51Z",
