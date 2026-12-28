@@ -36,6 +36,11 @@
   ],
   "@undercard594": [
    {
+    "id": "UDcDU7Epos8",
+    "title": "Cooking prep in chess",
+    "published": "2026-12-28"
+   },
+   {
     "id": "Wi_bz3iiEqk",
     "title": "I Fought NotBlueLeaf on minemen",
     "published": "2026-12-22"
@@ -44,11 +49,6 @@
     "id": "27i9fTU9YhI",
     "title": "I Got Hunted by Minecrafts DEADLIEST Bandits",
     "published": "2026-11-11"
-   },
-   {
-    "id": "oNyhbd0kBjQ",
-    "title": "October 1, 2026",
-    "published": "2026-10-01"
    }
   ],
   "@vexan22": [
@@ -241,8 +241,8 @@
   }
  ],
  "members": 159,
- "online": 27,
- "updated": "2026-12-28T03:21Z",
+ "online": 18,
+ "updated": "2026-12-28T12:15Z",
  "live": {},
  "skins": {
   "@acehardware67": {
