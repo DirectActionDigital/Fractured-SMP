@@ -241,8 +241,8 @@
   }
  ],
  "members": 161,
- "online": 38,
- "updated": "2027-01-01T20:37Z",
+ "online": 33,
+ "updated": "2027-01-02T01:42Z",
  "live": {},
  "skins": {
   "@acehardware67": {
@@ -255,7 +255,7 @@
   },
   "@undercard594": {
    "name": "UNDERcard594",
-   "model": "slim"
+   "model": "default"
   },
   "@vexan22": {
    "name": "_Vexan_",
